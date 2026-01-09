@@ -1,0 +1,18 @@
+[project]
+name = "tts-audiobooks"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.14.3",
+    "ebooklib>=0.20",
+    "pydub>=0.25.1",
+    "pymupdf>=1.26.7",
+    "setuptools<81",
+    "streamlit>=1.52.2",
+    "torch==2.4.1",
+    "torchaudio==2.4.1",
+    "transformers>=4.33.0,<4.40.0",
+    "tts>=0.22.0",
+]

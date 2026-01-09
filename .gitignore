@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+.env
+.python-version
+
+# TTS Models & Cache (Gigabytes of data, do not commit)
+.cache/
+.local/
+tts_models/
+
+# Project Specific
+output.wav
+output.mp3
+batch_output/
+*.zip
+temp_*.wav
+audio_fila_*.mp3
+
+# IDEs
+.vscode/
+.idea/
+.DS_Store

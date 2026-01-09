@@ -1,0 +1,9 @@
+streamlit
+pydub
+PyMuPDF
+EbookLib
+beautifulsoup4
+soundfile
+torch==2.4.1
+torchaudio==2.4.1
+TTS
